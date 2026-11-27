@@ -8,7 +8,7 @@ As a software engineer, I want to build useful apps for the devices people carry
 
 My purpose in creating the Android app was to learn how a mobile app is built: screens, user input, moving between screens, and saving data on the device. I reused my Kotlin code from the console version, which shows how code can grow into a bigger project.
 
-[Software Demo Video (Android app)](http://youtube.link.goes.here)
+[Software Demo Video (Android app)](https://youtu.be/tQam5Mgp22w)
 
 [Software Demo Video (console program)](https://youtu.be/3yYBdPBvpHY)
 
